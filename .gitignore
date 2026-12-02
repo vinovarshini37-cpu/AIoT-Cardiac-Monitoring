@@ -1,0 +1,19 @@
+# Python virtual environments
+**/venv/
+**/venv*/
+**/__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.*
+
+# Node modules
+node_modules/
+
+# Database files
+*.db
+*.sqlite3
+
+# Build files
+dist/
