@@ -47,14 +47,45 @@ The system collects sensor data using an ESP32 microcontroller and displays the 
 
 ## Features
 
-- Heart rate monitoring (BPM)
-- SpO₂ monitoring
+- Real-time heart rate monitoring (BPM)
+- Real-time SpO₂ monitoring
 - Body temperature monitoring
-- ECG waveform visualization
-- Vital signs dashboard
+- Live ECG waveform visualization
+- **Live Hardware Mode** using connected ESP32 and biomedical sensors
+- **Demo Mode** using simulated physiological readings
+- Seamless switching between Live Hardware Mode and Demo Mode
 - Normal and Attention status indicators
-- Machine learning-based experimental risk prediction
-- Demo mode and planned live hardware integration
+- Machine learning-based experimental cardiac risk prediction
+- Web-based dashboard for monitoring physiological parameters
+- Backend API and database integration
+
+## Operating Modes
+
+### 1. Live Hardware Mode
+
+When the ESP32 and biomedical sensors are connected, the system receives live physiological measurements.
+
+- AD8232 ECG sensor for ECG signal acquisition
+- MAX30102 sensor for heart rate and SpO₂ monitoring
+- LM35 sensor for temperature measurement
+- Real-time data display through the web dashboard
+
+### 2. Demo Mode
+
+Demo Mode allows the application to operate without physical hardware connections.
+
+- Displays simulated physiological readings.
+- Demonstrates ECG waveform visualization.
+- Shows vital sign status and AI risk prediction.
+- Useful for software testing, presentations, and demonstrations.
+
+Both operating modes are implemented and functional.
+
+## Project Status
+
+**Completed Functional Prototype**
+
+The software application, dashboard, demo mode, and live hardware monitoring mode are implemented and working. Live monitoring requires the connected and functioning ESP32 and sensors.
 
 ## Project Structure
 
